@@ -65,14 +65,12 @@ export function collisionSystemFactory({
 				// two temp AABB literals (four objects) on every pair check; this
 				// reads the hoisted bounds directly. Same comparison as
 				// `intersects()` in lib/collision/aabb.ts.
-				if (
-					!(
-						left < otherLeft + otherBoxCollider.width &&
-						right > otherLeft &&
-						top < otherTop + otherBoxCollider.height &&
-						bottom > otherTop
-					)
-				) {
+				if (!(
+					left < otherLeft + otherBoxCollider.width &&
+					right > otherLeft &&
+					top < otherTop + otherBoxCollider.height &&
+					bottom > otherTop
+				)) {
 					continue;
 				}
 
